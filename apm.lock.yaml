@@ -1,0 +1,19 @@
+lockfile_version: '1'
+generated_at: '2026-06-23T16:35:02.997450+00:00'
+apm_version: 0.21.0
+dependencies:
+- repo_url: yelghali/apm-marketplace
+  host: github.com
+  resolved_commit: b2ada4266319b7fbc3a130bd5c647553ccbc2b55
+  resolved_ref: v1.0.0
+  package_type: apm_package
+  deployed_files:
+  - .agents/skills/pr-description
+  - .agents/skills/pr-description/SKILL.md
+  - .github/agents/code-reviewer.agent.md
+  - .github/instructions/commit-style.instructions.md
+  deployed_file_hashes:
+    .agents/skills/pr-description/SKILL.md: sha256:ffe9d3f2686f6f97cc7a88e85b2becb1bf9964424aaa6eec3ab82baed3915cd4
+    .github/agents/code-reviewer.agent.md: sha256:4facc2a1f2ba6e97f7325d4c5b678c37f39b509e14edc272c0f20db3fdc63410
+    .github/instructions/commit-style.instructions.md: sha256:de3ed8c6319bf42f132b4454fecef787450eb00de036973e462befa4bcd22324
+  content_hash: sha256:b4a4a7f2e610c55af697ae15e01be4f17c5c2127c19f415d768d445bc62b966c

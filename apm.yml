@@ -1,0 +1,10 @@
+name: apm-consumer
+version: 1.0.0
+description: APM project for apm-consumer
+author: yelghali
+dependencies:
+  apm:
+  - yelghali/apm-marketplace#v1.0.0
+  mcp: []
+includes: auto
+scripts: {}
